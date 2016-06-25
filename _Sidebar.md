@@ -1,3 +1,5 @@
 ![Logo Bash](http://design.ubuntu.com/wp-content/uploads/ubuntu-logo32.png)
-- [Wiki](https://github.com/iicc1/TgBash/wiki/Wiki-TgBash)
+- [Wiki](https://github.com/iicc1/TgBash/wiki)
 - [Code](https://github.com/iicc1/TgBash)
+- [Channel](https://telegram.me/TgBash)
+- [Test bot](https://telegram.me/TgBashBot)
