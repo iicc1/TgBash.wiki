@@ -1,1 +1,1 @@
-![Logo Bash](http://www.ranjitsinghonline.com/wp-content/uploads/2016/05/Bash_Scripting.jpeg)
+![Logo Bash](http://design.ubuntu.com/wp-content/uploads/ubuntu-logo32.png)
