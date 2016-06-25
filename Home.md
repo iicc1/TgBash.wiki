@@ -6,7 +6,7 @@
 * [Creating a bot](https://github.com/iicc1/TgBash/wiki/Home#creating-a-bot)
 * [Receive data](https://github.com/iicc1/TgBash/wiki/Home#receive-data)
 * [Usage](https://github.com/iicc1/TgBash/wiki/Home#usage)
-* [Uses of bot.sh](https://github.com/iicc1/TgBash/wiki/Home#bot.sh)
+* [Uses of bot.sh](https://github.com/iicc1/TgBash/wiki#uses-of-botsh)
 
 --
 --
