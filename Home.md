@@ -270,6 +270,8 @@ Now, you can add your own inline keyboards.
 
 You need edit the file inline_keyboards.sh and add your own keyboard (inline)
 The file inline_keyboards.sh you'll find it in _settings/_
+
+Just a keyboard ([example 1](https://github.com/iicc1/TgBash/blob/master/settings/inline_keyboards.sh#L10-L12))
 ```bash
 # The field inline_keyboard is required, set NAME and then the symbol '='.
 inline_keyboard[NAME]
@@ -279,7 +281,7 @@ inline_keyboard[NAME]
 			]}'
 # Look example 1
 ```
-Also, you can add multiples keyboards
+Also, you can add multiples keyboards ([example 2](https://github.com/iicc1/TgBash/blob/master/settings/inline_keyboards.sh#L14-L17), [example 3](https://github.com/iicc1/TgBash/blob/master/settings/inline_keyboards.sh#L19-L22))
 ```bash
 # Keyboard multiple (first keyboard UP and then DOWN)
 '{"inline_keyboard":[
