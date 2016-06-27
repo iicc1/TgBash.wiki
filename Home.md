@@ -6,6 +6,7 @@
 * [Creating a bot](https://github.com/iicc1/TgBash/wiki#creating-a-bot)
 * [Receive data](https://github.com/iicc1/TgBash/wiki#receive-data)
 * [Usage](https://github.com/iicc1/TgBash/wiki#usage)
+* [Inline keyboards](https://github.com/iicc1/TgBash/wiki#inline-keyboards)
 * [Uses of bot.sh](https://github.com/iicc1/TgBash/wiki#uses-of-botsh)
 
 --
@@ -264,7 +265,39 @@ To send stickers through an *inline query*:
 ```
 answer_inline_query "$iQUERY[ID]" "cached_sticker" "identifier for the sticker"
 ```
---
+### Inline keyboards
+Now, you can add your own inline keyboards.
+
+You need edit the file inline_keyboards.sh and add your own keyboard (inline)
+The file inline_keyboards.sh you'll find it in _settings/_
+```bash
+# The field inline_keyboard is required, set NAME and then the symbol '='.
+inline_keyboard[NAME]
+# And then:
+'{"inline_keyboard":[
+			[{"text":"Google","url":"'https://google.com'"}]
+			]}'
+# Look example 1
+```
+Also, you can add multiples keyboards
+```bash
+# Keyboard multiple (first keyboard UP and then DOWN)
+'{"inline_keyboard":[
+ 			[{"text":"UP","url":"'https://google.com'"}],
+ 			[{"text":"DOWN","url":"'https://google.com'"}]
+ 			]}'
+# Look example 2
+
+# Keyboard multiple first keyboard LEFT and then RIGHT)
+
+'{"inline_keyboard":[
+			[{"text":"LEFT","url":"'https://google.com'"},
+			{"text":"RIGHT","url":"'https://google.com'"}]
+			]}'
+# Look example 3
+```
+
+
 ###  Uses of bot.sh
 ``` bash
 # Starting the bot without tmux
