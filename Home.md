@@ -1,5 +1,5 @@
 # Wiki TgBash
-**TgBash** is a opensource based [telegram-bot-bash](https://github.com/topkecleon/telegram-bot-bash) **_¿Why bash?_** Because it's really simple to create a telegram bot. The original code is of [Topkecleon](https://github.com/topkecleon) and the code developers of TgBash [Ignacio](https://github.com/iicc1) and [Harry](https://github.com/jarriztg)
+**TgBash** is a opensource based [telegram-bot-bash](https://github.com/topkecleon/telegram-bot-bash) **_¿Why bash?_** Because it's really simple to create a telegram bot. The original code is of [Topkecleon](https://github.com/topkecleon) and the code developers of TgBash [Ignacio](https://github.com/iicc1)([@iicc1](http://telegram.me/iicc1)) and [Harry](https://github.com/jarriztg)([@jarriz](http://telegram.me/jarriz))
 
 ## Index
 
