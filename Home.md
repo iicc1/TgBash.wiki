@@ -79,7 +79,8 @@ group. This step is up to you actually.
 13. @botfather replies with `Success! The new status is: DISABLED. /help`
 
 
-------------------------------------
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
 
 ## Receive data
 You can read incoming data using the following variables:
@@ -141,6 +142,8 @@ You can read incoming data using the following variables:
  * ```${LOCATION[LONGITUDE]}```: Longitude
  * ```${LOCATION[LATITUDE]}```: Latitude
 
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
 
 ## Usage
 ### Messages
@@ -183,11 +186,18 @@ This function also allows a third parameter that disables additional function pa
 send_message "${CHAT[ID]}" "text" "safe"
 ```
 
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
+
 ### Files
 To send images, videos, voice files, photos ecc use the ```send_photo``` function (remember to change the safety Regex @ line 14 of command.sh to allow sending files only from certain directories):
 ```
 send_file "${CHAT[ID]}" "./doge.jpg" "Lool"
 ```
+
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
+
 ### Locations and venues
 To send locations use the ```send_location``` function:
 ```
@@ -197,17 +207,29 @@ To send venues use the ```send_venue``` function:
 ```
 send_venue "${CHAT[ID]}" "Latitude" "Longitude" "Title" "Address" "optional foursquare id"
 ```
+
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
+
 ### Forwards
 To forward messages use the ```forward``` function:
 ```
 forward "${CHAT[ID]}" "from_chat_id" "message_id"
 ```
+
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
+
 ### Actions
 To send a chat action use the ```send_action``` function.
 Allowed values: typing for text messages, upload_photo for photos, record_video or upload_video for videos, record_audio or upload_audio for audio files, upload_document for general files, find_location for locations.
 ```
 send_action "${CHAT[ID]}" "action"
 ```
+
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
+
 
 ### Keyboards
 You can send a keyboard with multiples forms.
@@ -239,7 +261,8 @@ echo "Text that will appear in chat? mykeyboardstartshere \"Yep, sure\" \"No, hi
 ```
 Please note that you can either send a location or a venue, not both. To send a venue add the mytitlestartshere and the myaddressstartshere keywords.
 
-
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
 
 ### Inline queries
 The following commands allows users to interact with your bot via *inline queries*.
@@ -283,6 +306,10 @@ To send stickers through an *inline query*:
 ```
 answer_inline_query "$iQUERY[ID]" "cached_sticker" "identifier for the sticker"
 ```
+
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
+
 ### Inline keyboards
 Now, you can add your own inline keyboards.
 
@@ -324,6 +351,41 @@ You need add your keyboard in commands.sh
 			;;
 ```
 
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
+
+### Available commands
+###### Users
+| Commmand | Availability | Action |
+| :---         |     :---:      |          ---: |
+| `/start | /help`  | _private_     | Send the principal information about the bot.   
+| `/info`     | _private_ l _chat_       | Get information about the bot code with inline keyboard.     
+| `/calculator` | _private_ l _chat_ | Start a interactive calculator.
+| `/cancel` | _private_ l _chat_ | Cancel any currently running interactive chats.
+| `/echo <text>` | _private_ l _chat_ | The bot will send a echo message (markdown compatible).
+| `/myinfo ` | _private_ l _chat_ | The bot will send your info user.
+| `/getmembers` | _private_ l _chat_ | The bot will you send the count of members in the chat.
+| `/calc <expr>` | _private_ l _chat_ | The bot will calculate the expression.
+| `/kickme` | _private_ l _chat_ | You will be autokicked from the chat.
+| `/ct <message>` | _private_ l _chat_ | Send a message to the bot admins.
+  
+###### Admins
+| Commmand | Availability | Action |
+| :---         |     :---:      |          ---: |
+| `/setlang EN | ES` | _private_ l _chat_ | Change the lang if is available.
+| `/leavechat` | _private_ l _chat_ | The bot will leave the group with this command.
+| `/broadcast <text>` | _private_ l _chat_ | The bot will send a broadcast (markdown compatible).
+| `/kick <by reply>` | _private_ l _chat_ | The bot will kick the user by reply (the user can back again).
+| `/ban <by reply>` | _private_ l _chat_ | The bot will ban the user by reply (the user cant back again).
+| `/unban <by reply>` | _private_ l _chat_ | The bot will unban the user by reply if is banned.
+| `/infobot` | _private_ l _chat_ | The bot will reply the information of the bot.
+| `/su <command>` | _private_ l _chat_ | Run a command in the console sending the reply.
+| `/ip` | _private_ l _chat_ | The bot will send the IP Server.
+| `/gban <by reply>` | _private_ l _chat_ | The user replied will be gbanned.
+| `/ungban <by reply>` | _private_ l _chat_ | The user replied will be ungbanned
+
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
 
 ###  Uses of bot.sh
 ``` bash
@@ -354,3 +416,6 @@ You need add your keyboard in commands.sh
 # Sending broadcasts to all users
 ./bot.sh broadcast "Hey everybody! This is a *broadcast*."
 ```
+
+|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
+------------------------------------------------------------------
