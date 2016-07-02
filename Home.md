@@ -13,7 +13,8 @@
  * [actions](https://github.com/iicc1/TgBash/wiki#actions)
  * [keyboards](https://github.com/iicc1/TgBash/wiki#keyboards)
  * [inline queries](https://github.com/iicc1/TgBash/wiki#inline-queries)
- * [Inline keyboards](https://github.com/iicc1/TgBash/wiki#inline-keyboards)
+ * [inline keyboards](https://github.com/iicc1/TgBash/wiki#inline-keyboards)
+* [Available commands](https://github.com/iicc1/TgBash/wiki#available-commands)
 * [Uses of bot.sh](https://github.com/iicc1/TgBash/wiki#uses-of-botsh)
 
 --
