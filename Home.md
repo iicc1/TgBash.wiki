@@ -420,6 +420,3 @@ Commands availables in TgBash Bots
 # Sending broadcasts to all users
 ./bot.sh broadcast "Hey everybody! This is a *broadcast*."
 ```
-
-|[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
-------------------------------------------------------------------
