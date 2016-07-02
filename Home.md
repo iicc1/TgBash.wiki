@@ -8,7 +8,12 @@
 * [Usage](https://github.com/iicc1/TgBash/wiki#usage)
  * [messages](https://github.com/iicc1/TgBash/wiki#messages)
  * [files](https://github.com/iicc1/TgBash/wiki#files)
-* [Inline keyboards](https://github.com/iicc1/TgBash/wiki#inline-keyboards)
+ * [locations and venues](https://github.com/iicc1/TgBash/wiki#locations-and-venues)
+ * [forwards](https://github.com/iicc1/TgBash/wiki#forwards)
+ * [actions](https://github.com/iicc1/TgBash/wiki#actions)
+ * [keyboards](https://github.com/iicc1/TgBash/wiki#keyboards)
+ * [inline queries](https://github.com/iicc1/TgBash/wiki#inline-queries)
+ * [Inline keyboards](https://github.com/iicc1/TgBash/wiki#inline-keyboards)
 * [Uses of bot.sh](https://github.com/iicc1/TgBash/wiki#uses-of-botsh)
 
 --
@@ -183,10 +188,7 @@ To send images, videos, voice files, photos ecc use the ```send_photo``` functio
 ```
 send_file "${CHAT[ID]}" "./doge.jpg" "Lool"
 ```
-To send custom keyboards use the ```send_keyboard``` function:
-```
-send_keyboard "${CHAT[ID]}" "Text that will appear in chat?" "Yes" "No"
-```
+### Locations and venues
 To send locations use the ```send_location``` function:
 ```
 send_location "${CHAT[ID]}" "Latitude" "Longitude"
@@ -195,17 +197,25 @@ To send venues use the ```send_venue``` function:
 ```
 send_venue "${CHAT[ID]}" "Latitude" "Longitude" "Title" "Address" "optional foursquare id"
 ```
+### Forwards
 To forward messages use the ```forward``` function:
 ```
 forward "${CHAT[ID]}" "from_chat_id" "message_id"
 ```
+### Actions
 To send a chat action use the ```send_action``` function.
 Allowed values: typing for text messages, upload_photo for photos, record_video or upload_video for videos, record_audio or upload_audio for audio files, upload_document for general files, find_location for locations.
 ```
 send_action "${CHAT[ID]}" "action"
 ```
 
-To create interactive chats, write (or edit the question script) a normal bash (or C or python) script, chmod +x it and then change the argument of the startproc function to match the command you usually use to start the script.
+### Keyboards
+You can send a keyboard with multiples forms.
+To send custom keyboards use the ```send_keyboard``` function:
+```
+send_keyboard "${CHAT[ID]}" "Text that will appear in chat?" "Yes" "No"
+```
+To create interactive chats with keyboards, locations ,etc. Write (or edit the question script) a normal bash (or C or python) script, chmod +x it and then change the argument of the startproc function to match the command you usually use to start the script.
 The text that the script will output will be sent in real time to the user, and all user input will be sent to the script (as long as it's running or until the user kills it with /cancel).
 To open up a keyboard in an interactive script, print out the keyboard layout in the following way:
 ```
@@ -229,6 +239,9 @@ echo "Text that will appear in chat? mykeyboardstartshere \"Yep, sure\" \"No, hi
 ```
 Please note that you can either send a location or a venue, not both. To send a venue add the mytitlestartshere and the myaddressstartshere keywords.
 
+
+
+### Inline queries
 The following commands allows users to interact with your bot via *inline queries*.
 In order to enable **inline mode**, send `/setinline` command to [@BotFather](https://telegram.me/botfather) and provide the placeholder text that the user will see in the input field after typing your bot’s name.
 Also, edit line 12 from `commands.sh` putting a "1".
