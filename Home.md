@@ -345,7 +345,7 @@ Also, you can add multiples keyboards ([example 2](https://github.com/iicc1/TgBa
 # Look example 3
 ```
 
-You need add your keyboard in commands.sh
+You need add your keyboard in `commands.sh`
 ```bash
 '/command')
 			send_inline_keyboard "${CHAT[ID]}" "Message before" "${inline_keyboard[NAME]}"
