@@ -197,7 +197,7 @@ send_message "${CHAT[ID]}" "text" "safe"
 ------------------------------------------------------------------
 
 ### Files
-To send files like photos, videos, etc like files:
+To send files like photos, videos, etc. You will need use:
 ```
 send_file "${CHAT[ID]}" "./doge.jpg" "Description"
 ```
