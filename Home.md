@@ -6,6 +6,8 @@
 * [Creating a bot](https://github.com/iicc1/TgBash/wiki#creating-a-bot)
 * [Receive data](https://github.com/iicc1/TgBash/wiki#receive-data)
 * [Usage](https://github.com/iicc1/TgBash/wiki#usage)
+ * [messages](https://github.com/iicc1/TgBash/wiki#messages)
+ * [files](https://github.com/iicc1/TgBash/wiki#files)
 * [Inline keyboards](https://github.com/iicc1/TgBash/wiki#inline-keyboards)
 * [Uses of bot.sh](https://github.com/iicc1/TgBash/wiki#uses-of-botsh)
 
@@ -74,7 +76,7 @@ group. This step is up to you actually.
 
 ------------------------------------
 
-### Receive data
+## Receive data
 You can read incoming data using the following variables:
 
 * ```$MESSAGE```: Incoming messages.
@@ -135,7 +137,8 @@ You can read incoming data using the following variables:
  * ```${LOCATION[LATITUDE]}```: Latitude
 
 
-### Usage
+## Usage
+### Messages
 To send messages use the ```send_message``` function:
 ```
 send_message "${CHAT[ID]}" "lol"
@@ -174,6 +177,8 @@ This function also allows a third parameter that disables additional function pa
 ```
 send_message "${CHAT[ID]}" "text" "safe"
 ```
+
+### Files
 To send images, videos, voice files, photos ecc use the ```send_photo``` function (remember to change the safety Regex @ line 14 of command.sh to allow sending files only from certain directories):
 ```
 send_file "${CHAT[ID]}" "./doge.jpg" "Lool"
