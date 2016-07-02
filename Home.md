@@ -197,9 +197,9 @@ send_message "${CHAT[ID]}" "text" "safe"
 ------------------------------------------------------------------
 
 ### Files
-To send images, videos, voice files, photos ecc use the ```send_photo``` function (remember to change the safety Regex @ line 14 of command.sh to allow sending files only from certain directories):
+To send files like photos, videos, etc like files:
 ```
-send_file "${CHAT[ID]}" "./doge.jpg" "Lool"
+send_file "${CHAT[ID]}" "./doge.jpg" "Description"
 ```
 
 |[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
@@ -274,7 +274,7 @@ Please note that you can either send a location or a venue, not both. To send a 
 ### Inline queries
 The following commands allows users to interact with your bot via *inline queries*.
 In order to enable **inline mode**, send `/setinline` command to [@BotFather](https://telegram.me/botfather) and provide the placeholder text that the user will see in the input field after typing your bot’s name.
-Also, edit line 12 from `commands.sh` putting a "1".
+
 Note that you can't modify the first two parameters of the function `answer_inline_query`, only the ones after them.
 
 To send messsages or links through an *inline query*:
