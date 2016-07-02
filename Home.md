@@ -355,34 +355,38 @@ You need add your keyboard in commands.sh
 ------------------------------------------------------------------
 
 ### Available commands
+Commands availables in TgBash Bots
+
+`PV = Private    CH = Chat`
+
 ###### Users
 | Commmand | Availability | Action |
 | :---         |     :---:      |          ---: |
-| `/start | /help`  | _private_     | Send the principal information about the bot.   
-| `/info`     | _private_ l _chat_       | Get information about the bot code with inline keyboard.     
-| `/calculator` | _private_ l _chat_ | Start a interactive calculator.
-| `/cancel` | _private_ l _chat_ | Cancel any currently running interactive chats.
-| `/echo <text>` | _private_ l _chat_ | The bot will send a echo message (markdown compatible).
-| `/myinfo ` | _private_ l _chat_ | The bot will send your info user.
-| `/getmembers` | _private_ l _chat_ | The bot will you send the count of members in the chat.
-| `/calc <expr>` | _private_ l _chat_ | The bot will calculate the expression.
-| `/kickme` | _private_ l _chat_ | You will be autokicked from the chat.
-| `/ct <message>` | _private_ l _chat_ | Send a message to the bot admins.
+| `/start | /help`  | _PV_     | Send the principal information about the bot.   
+| `/info`     | _PV_ / _CH_       | Get information about the bot code with inline keyboard.     
+| `/calculator` | _PV_ / _CH_  | Start a interactive calculator.
+| `/cancel` | _PV_ / _CH_  | Cancel any currently running interactive chats.
+| `/echo <text>` | _PV_ / _CH_  | The bot will send a echo message (markdown compatible).
+| `/myinfo ` | _PV_ / _CH_  | The bot will send your info user.
+| `/getmembers` | _CH_  | The bot will you send the count of members in the chat.
+| `/calc <expr>` | _PV_ / _CH_  | The bot will calculate the expression.
+| `/kickme` | _CH_  | You will be autokicked from the chat.
+| `/ct <message>` | _PV_ / _CH_  | Send a message to the bot admins.
   
 ###### Admins
 | Commmand | Availability | Action |
 | :---         |     :---:      |          ---: |
-| `/setlang EN | ES` | _private_ l _chat_ | Change the lang if is available.
-| `/leavechat` | _private_ l _chat_ | The bot will leave the group with this command.
-| `/broadcast <text>` | _private_ l _chat_ | The bot will send a broadcast (markdown compatible).
-| `/kick <by reply>` | _private_ l _chat_ | The bot will kick the user by reply (the user can back again).
-| `/ban <by reply>` | _private_ l _chat_ | The bot will ban the user by reply (the user cant back again).
-| `/unban <by reply>` | _private_ l _chat_ | The bot will unban the user by reply if is banned.
-| `/infobot` | _private_ l _chat_ | The bot will reply the information of the bot.
-| `/su <command>` | _private_ l _chat_ | Run a command in the console sending the reply.
-| `/ip` | _private_ l _chat_ | The bot will send the IP Server.
-| `/gban <by reply>` | _private_ l _chat_ | The user replied will be gbanned.
-| `/ungban <by reply>` | _private_ l _chat_ | The user replied will be ungbanned
+| `/setlang EN | ES` | _PV_ / _CH_  | Change the lang if is available.
+| `/leavechat` | _CH_  | The bot will leave the group with this command.
+| `/broadcast <text>` | _PV_ / _CH_  | The bot will send a broadcast (markdown compatible).
+| `/kick <by reply>` | _CH_  | The bot will kick the user by reply (the user can back again).
+| `/ban <by reply>` | _CH_  | The bot will ban the user by reply (the user cant back again).
+| `/unban <by reply>` | _CH_  | The bot will unban the user by reply if is banned.
+| `/infobot` | _PV_ / _CH_  | The bot will reply the information of the bot.
+| `/su <command>` | _PV_ / _CH_  | Run a command in the console sending the reply.
+| `/ip` | _PV_ / _CH_  | The bot will send the IP Server.
+| `/gban <by reply>` | _PV_ / _CH_   | The user replied will be gbanned.
+| `/ungban <by reply>` | _PV_ / _CH_  | The user replied will be ungbanned
 
 |[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
 ------------------------------------------------------------------
