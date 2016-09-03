@@ -20,6 +20,7 @@
  * [keyboards](https://github.com/iicc1/TgBash/wiki#keyboards)
  * [inline queries](https://github.com/iicc1/TgBash/wiki#inline-queries)
  * [inline keyboards](https://github.com/iicc1/TgBash/wiki#inline-keyboards)
+* [Entries](https://github.com/iicc1/TgBash/wiki#entries)
 * [Available commands](https://github.com/iicc1/TgBash/wiki#available-commands)
 * [Uses of bot.sh](https://github.com/iicc1/TgBash/wiki#uses-of-botsh)
 
@@ -360,6 +361,74 @@ You need add your keyboard in `commands.sh`
 
 |[return to index](https://github.com/iicc1/TgBash/wiki#index)   |
 ------------------------------------------------------------------
+
+### Entries
+You can add entries taking the text command after the command
+
+*Adding a command*
+```bash
+echo $MESSAGE | grep -w "/command" #Change "/command" with your command
+if [ $? == 0 ]; then
+		#action
+fi
+```
+
+Entries [types]
+* ```${ENTRY[1]}```: --- '*```/command this will read the first word```*'
+
+**Result**: *this*
+
+* ```${ENTRY[1-]}```: --- '*```/command this will read all the text```*'
+
+**Result**: *this will read all the text*
+
+* ```${ENTRY[2]}```: --- '*```/command this will read the second word```*'
+
+**Result**: *will*
+
+* ```${ENTRY[2-]}```: --- '*```/command this will read the second word and the next text```*'
+
+**Result**: *will read the second word and the next text*
+
+* ```${ENTRY[3]}```: --- '*```/command this will read the third word```*'
+
+**Result**: *read*
+
+
+* ```${ENTRY[3-]}```: --- '*```/command this will read the third word and the next text```*'
+
+**Result**: *read the third word and the next text*
+
+And, following the sequence to [5-] (max number)
+
+Examples:
+
+```bash
+echo $MESSAGE | grep -w "/test"
+if [ $? == 0 ]; then
+		send_message "${CHAT[ID]}" "First word: ${ENTRY[1]}
+Second word: ${ENTRY[2]}
+Third word: ${ENTRY[3]}
+Four word: ${ENTRY[4]}
+Five word: ${ENTRY[5]}
+Text: ${ENTRY[1-]}"
+fi
+```
+
+Usage: ```/test one two three four five```
+
+Returns: 
+```
+         First word: one
+         Second word: two
+         Third word: three
+         Four word: four
+         Five word: five
+         Text: one two three four five
+```
+        
+
+
 
 ### Available commands
 Commands availables in TgBash Bots
